@@ -1,0 +1,115 @@
+{
+  "test": "preserve authentication intent without keeping a supplied value",
+  "before_module_sha256": "d4ecdfe4e45ff17b46b60cbc851674c6ede54cbdd73ce4eeba07a6e3e2b53caa",
+  "before": [
+    {
+      "synthetic": "OTP not working.",
+      "masked": "[SECRET] working.",
+      "masks": [
+        "SECRET"
+      ]
+    },
+    {
+      "synthetic": "My password reset link expired.",
+      "masked": "My [SECRET] link expired.",
+      "masks": [
+        "SECRET"
+      ]
+    },
+    {
+      "synthetic": "OTP: 000381",
+      "masked": "[SECRET]",
+      "masks": [
+        "SECRET"
+      ]
+    },
+    {
+      "synthetic": "password=reset",
+      "masked": "[SECRET]",
+      "masks": [
+        "SECRET"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "synthetic": "OTP not working.",
+      "masked": "OTP not working.",
+      "masks": []
+    },
+    {
+      "synthetic": "My password reset link expired.",
+      "masked": "My password reset link expired.",
+      "masks": []
+    },
+    {
+      "synthetic": "OTP: 000381",
+      "masked": "[SECRET]",
+      "masks": [
+        "SECRET"
+      ]
+    },
+    {
+      "synthetic": "password=reset",
+      "masked": "[SECRET]",
+      "masks": [
+        "SECRET"
+      ]
+    }
+  ],
+  "first_benchmark": {
+    "module_sha256": {
+      "pii_shield": "5b77062cc0219fb5bfbd7929c5f329d93b83f51d8cffe2854a3d95db11c18af1",
+      "triage_router": "775b0213e3d8d0d93836aef2875b352693a54cd1321e6e5578cb0e2d92b8ff2d"
+    },
+    "fixture_sha256": "5463e8fb981ebcf7e58263730dad4dd395822c8f76c9998e218c011ee4ac6d9f",
+    "errors": [
+      {
+        "case": "TG-008",
+        "signals": [],
+        "masks": [
+          "EMAIL"
+        ],
+        "prediction": "ESCALATE_HUMAN",
+        "reason": "LOW_CONFIDENCE",
+        "target": "ACCOUNT_SECURITY"
+      },
+      {
+        "case": "TG-025",
+        "signals": [
+          "CHARGE",
+          "INVOICE",
+          "PLANS"
+        ],
+        "masks": [],
+        "prediction": "ESCALATE_HUMAN",
+        "reason": "LOW_CONFIDENCE",
+        "target": "BILLING_REFUND"
+      },
+      {
+        "case": "TG-038",
+        "signals": [
+          "INVOICE",
+          "INTRUSION"
+        ],
+        "masks": [],
+        "prediction": "ESCALATE_HUMAN",
+        "reason": "CONFLICT",
+        "target": "ACCOUNT_SECURITY"
+      },
+      {
+        "case": "TG-047",
+        "signals": [
+          "DELIVERY",
+          "CONSENT",
+          "QUESTION"
+        ],
+        "masks": [],
+        "prediction": "ESCALATE_HUMAN",
+        "reason": "CONFLICT",
+        "target": "COMPLIANCE_PRIVACY"
+      }
+    ],
+    "macro_f1": 0.963938
+  }
+}

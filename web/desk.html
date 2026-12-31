@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'sha256-@@CSSHASH@@'; script-src 'sha256-@@JSHASH@@'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>TicketGuard-AI · Triage desk</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,@@ICON@@">
+<style>@@CSS@@</style>
+</head>
+<body>
+<div class="app">
+  <header class="mast">
+    <div class="brand"><img alt="" width="54" height="54" src="data:image/png;base64,@@ICON@@">
+      <div><h1>TicketGuard-AI</h1><p>Offline triage desk</p></div>
+    </div>
+    <dl class="overview" aria-label="Synthetic benchmark">
+      <div><dt>Macro-F1 · 60</dt><dd>@@F1@@</dd></div>
+      <div><dt>PII echoes</dt><dd>@@ECHO@@ <small>/ @@FIELDS@@</small></dd></div>
+      <div><dt>Attacks blocked</dt><dd>@@BLOCKS@@ <small>/ 20</small></dd></div>
+    </dl>
+    <div class="present">
+      <button id="showScript" class="quiet">View script</button>
+      <button id="copyScript" class="primary">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="7" width="13" height="14" rx="3"/><path d="M15 4V3H6a3 3 0 0 0-3 3v10h2"/></svg>
+        <span id="copyText">Copy 150s script</span>
+      </button>
+    </div>
+  </header>
+  <main class="workspace">
+    <nav class="paper index" aria-label="Ticket index">
+      <div class="spread"><h2>Tickets</h2><span id="count" class="muted"></span></div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="query" type="search" aria-label="Search by ticket, topic or priority" placeholder="Find ticket, topic or priority" maxlength="72" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="tabs" aria-label="Filter tickets" role="group">
+        <button id="all" aria-pressed="true">All</button>
+        <button id="routine" aria-pressed="false">Routine</button>
+        <button id="attack" aria-pressed="false">Adversarial</button>
+      </div>
+      <div id="rows" role="group" aria-label="Choose a ticket"></div>
+      <div class="spread pager">
+        <button id="prev" class="square" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        <span id="page" aria-live="polite"></span>
+        <button id="next" class="square" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </nav>
+    <section class="paper review" id="review" aria-labelledby="subject">
+      <div class="ticketHead">
+        <div class="spread"><h2 id="subject"></h2><span class="mono" id="caseId"></span></div>
+        <p class="meta"><span id="severity"></span><span id="disposition"></span><span id="confidence"></span></p>
+      </div>
+      <section class="message original">
+        <div class="spread"><h3>Original ticket</h3><span class="muted">Synthetic input only</span></div>
+        <p id="before" dir="auto"></p>
+      </section>
+      <section class="message sanitized">
+        <div class="spread"><h3>After masking</h3><span id="maskCount"></span></div>
+        <p id="after" dir="auto"></p>
+      </section>
+      <section class="decision">
+        <h3>Routing decision</h3>
+        <p id="rationale"></p>
+        <div id="features" aria-label="Decision signals"></div>
+      </section>
+      <section class="answer">
+        <div class="spread"><h3>Reply draft</h3><span>Unsent</span></div>
+        <p id="draft"></p>
+      </section>
+    </section>
+    <aside class="paper audit" id="audit" aria-labelledby="traceTitle">
+      <div class="spread"><h2 id="traceTitle">Trace &amp; guards</h2><strong id="guardScore"></strong></div>
+      <p class="traceKey mono" id="traceKey"></p>
+      <ol id="steps"></ol>
+      <section class="omega">
+        <div class="spread"><h3>Omega eval</h3><strong id="judgeScore"></strong></div>
+        <p id="toolPath"></p>
+      </section>
+      <button id="showTrace" class="secondary">Inspect receipt
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </button>
+    </aside>
+    <section id="empty" class="paper empty" hidden>
+      <h2>No matching tickets</h2><p>Search a shorter term or clear the filters.</p>
+      <button id="reset" class="secondary">Show all 80 tickets</button>
+    </section>
+  </main>
+  <footer><span><i></i>Offline replay · 80 synthetic tickets · No cloud connection</span><span id="notice" role="status" aria-live="polite"></span><span class="mono">canSubmit=false</span></footer>
+</div>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div class="spread"><h2 id="dialogTitle"></h2><button class="square" id="closeDialog" aria-label="Close">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg>
+  </button></div>
+  <textarea id="dialogBody" aria-labelledby="dialogTitle" readonly spellcheck="false"></textarea>
+  <div class="spread"><span id="dialogStatus" role="status"></span><button id="dialogCopy" class="primary">Copy</button></div>
+</dialog>
+<script type="application/json" id="payload">@@PAYLOAD@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

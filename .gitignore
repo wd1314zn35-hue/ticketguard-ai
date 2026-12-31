@@ -1,0 +1,18 @@
+# Workspaces, dependencies, secrets and operational state
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+jobs/
+vendor/
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+tests/.tg-work-*/
+*.pending
+*.log
+*.zip

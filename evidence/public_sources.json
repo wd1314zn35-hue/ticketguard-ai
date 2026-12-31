@@ -1,0 +1,170 @@
+{
+  "alk": {
+    "at_utc": "2026-12-30T02:55:27+00:00",
+    "bytes": 282776,
+    "http": 200,
+    "sha256": "999507880ce8d872e3daec45f12bbc872369ccec9c2166d654aae07b4e1cefcf",
+    "url": "https://docs.futureagi.com/docs/sdk/evals/evaluate"
+  },
+  "api": {
+    "at_utc": "2026-12-30T02:55:27+00:00",
+    "bytes": 418827,
+    "http": 200,
+    "sha256": "c8c6dc90efcda490f17859b152beba9c4ca55e690f1905d0abba41c9bcff2730",
+    "url": "https://docs.futureagi.com/docs/api/observability/otlp-ingestion"
+  },
+  "cookbook": {
+    "at_utc": "2026-12-30T02:55:25+00:00",
+    "bytes": 43158,
+    "http": 200,
+    "sha256": "494b5db13c95a8099b80db87363e1387fa0f93c51aa1766be7dac9d5730fec83",
+    "url": "https://raw.githubusercontent.com/future-agi/omega/v1.17.0/examples/cookbook/README.md"
+  },
+  "evals": {
+    "at_utc": "2026-12-30T02:55:27+00:00",
+    "bytes": 294609,
+    "http": 200,
+    "sha256": "8884c6c9c66fa256da334feb8700562efc0097cf00e7c65017a685b2efda6b4c",
+    "url": "https://docs.futureagi.com/docs/omega/how-to/production/write-an-eval-suite"
+  },
+  "futraw": {
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 37493,
+    "http": 200,
+    "sha256": "b4b5cd757aef51c2a3aab5d6851d31478a79ac864528f46086913a91827882e7",
+    "url": "https://raw.githubusercontent.com/future-agi/future-agi/main/README.md"
+  },
+  "futterms": {
+    "at_utc": "2026-12-30T02:55:24+00:00",
+    "bytes": 71916,
+    "http": 200,
+    "sha256": "303e969dadf52a1207a763f3edc3b58949adf32e8ad914bb9ae096f252a4e731",
+    "url": "https://spaces.geekroom.co.in/legal/terms-and-conditions"
+  },
+  "future": {
+    "at_utc": "2026-12-30T02:55:24+00:00",
+    "bytes": 286760,
+    "http": 200,
+    "sha256": "78a40f639365ded85b48a614c81ab2a4327cae45bfe580dda3e9fe04a5d5731e",
+    "url": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks"
+  },
+  "futuregh": {
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 509757,
+    "http": 200,
+    "sha256": "6322716ae03284095ccfa5017cf0c9b4230e8232333f120afc11f610a7c3fee0",
+    "url": "https://github.com/future-agi/future-agi"
+  },
+  "futurepdf": {
+    "at_utc": "2026-12-30T02:55:25+00:00",
+    "bytes": 644438,
+    "http": 200,
+    "pages": 9,
+    "sha256": "9d79b142d5a65061efd1a02018fcd6eaf335c5dac75951ef5d7eadc20828cdb1",
+    "url": "https://spaces.geekroom.co.in/images/programs/future-agi-hacks/participant-guide.pdf"
+  },
+  "guard": {
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 52961,
+    "http": 200,
+    "sha256": "9fcfa9b5c02d61bd88ca74337104f99ef41cdd40ac064f24d5fe2b056929107a",
+    "url": "https://raw.githubusercontent.com/future-agi/omega/v1.17.0/docs/public-docs/tutorials/guard-a-support-agent.md"
+  },
+  "observe": {
+    "at_utc": "2026-12-30T02:55:27+00:00",
+    "bytes": 251001,
+    "http": 200,
+    "sha256": "580d8bcff0086398f554fcfdb2ce5543cdfb07ea28148e2950d73a54fd85d041",
+    "url": "https://docs.futureagi.com/docs/observe/reference/otlp-ingestion"
+  },
+  "omega": {
+    "at_utc": "2026-12-30T02:55:25+00:00",
+    "bytes": 752626,
+    "http": 200,
+    "sha256": "09120c475fca710396e6a815a541407e715ecdd41e0bf86b069211ebe5f7d9f0",
+    "url": "https://github.com/future-agi/omega"
+  },
+  "omega2": {
+    "at_utc": "2026-12-30T02:55:25+00:00",
+    "bytes": 13989,
+    "http": 200,
+    "sha256": "e4bf18d1e32abda4fe20f2b0b0e70f8a72f53702e79e6c6ba5f03a35151aff88",
+    "url": "https://raw.githubusercontent.com/future-agi/omega/main/examples/cookbook/02-tool-calling-agent/README.md"
+  },
+  "omega26": {
+    "at_utc": "2026-12-30T02:55:25+00:00",
+    "bytes": 17865,
+    "http": 200,
+    "sha256": "4f1d4ee4195fe5789c2485ba114cd53cc89ffd555d8e808642e48e697e167df0",
+    "url": "https://raw.githubusercontent.com/future-agi/omega/main/examples/cookbook/26-document-qa-rag/README.md"
+  },
+  "omegaStart": {
+    "at_utc": "2026-12-30T02:55:28+00:00",
+    "bytes": 279887,
+    "http": 200,
+    "sha256": "9eda5cd4048b5271f474f40b377470c7f1d5c63f9708b716b78098e8b05ea8f1",
+    "url": "https://docs.futureagi.com/docs/omega/get-started/quickstart"
+  },
+  "omegac": {
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 555586,
+    "http": 200,
+    "sha256": "b4f2adad1a74e81598ec8e896cb9a1868d7e602748701a0c42f1b2255ad616fa",
+    "url": "https://github.com/future-agi/omega/tree/main/examples/cookbook"
+  },
+  "otlp": {
+    "at_utc": "2026-12-30T02:55:27+00:00",
+    "bytes": 289335,
+    "http": 200,
+    "sha256": "2ac715d241423f1ff52275b2b9e3a5189fd1391692976bb5fe66dd4eecf17ce9",
+    "url": "https://docs.futureagi.com/docs/omega/how-to/production/export-traces-to-otlp"
+  },
+  "release": {
+    "asset": {
+      "browser_download_url": "https://github.com/future-agi/omega/releases/download/v1.17.0/omega-cli-1.17.0.tar.gz",
+      "digest": "sha256:9bf804d7e71fe6cf812df3896439ebcdd3d4ed75e5dafcbbd92b076f9a3bed97",
+      "name": "omega-cli-1.17.0.tar.gz",
+      "size": 26198860
+    },
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 40534,
+    "http": 200,
+    "sha256": "f9c7d7ba57c9fd82edd7b3706f04b8622de0990e6d0f9ca5feac9b1bb28260a3",
+    "url": "https://api.github.com/repos/future-agi/omega/releases/tags/v1.17.0"
+  },
+  "resume": {
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 10428,
+    "http": 200,
+    "sha256": "bda11218dd7a6bac32933fc18d99b306477f18704f85803e9963e67532bc96f9",
+    "url": "https://raw.githubusercontent.com/future-agi/omega/v1.17.0/examples/cookbook/39-crash-safe-workflow/index.mjs"
+  },
+  "sdk": {
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 5633,
+    "http": 200,
+    "sha256": "f2bd973383cda5f8eb9cd51e63663676b7fb4c4a9c2e1cb4a164694a96ff05cd",
+    "url": "https://raw.githubusercontent.com/future-agi/omega/v1.17.0/packages/core/src/testing.ts"
+  },
+  "tools": {
+    "at_utc": "2026-12-30T02:55:26+00:00",
+    "bytes": 4857,
+    "http": 200,
+    "sha256": "a4cf1651b088a4edf3ddea3656e4a30e41d20f7c7859cab6d82a2c20d407057d",
+    "url": "https://raw.githubusercontent.com/future-agi/omega/v1.17.0/examples/cookbook/02-tool-calling-agent/index.mjs"
+  },
+  "tracing": {
+    "at_utc": "2026-12-30T02:55:27+00:00",
+    "bytes": 271063,
+    "http": 200,
+    "sha256": "e04433ec53767ca735cd361a3660d604554b7b38f7c6d1dd4dfd74fcbff5a33c",
+    "url": "https://docs.futureagi.com/docs/cookbook/quickstart/manual-tracing"
+  },
+  "workflow": {
+    "at_utc": "2026-12-30T02:55:27+00:00",
+    "bytes": 314616,
+    "http": 200,
+    "sha256": "babd045967e5b53ca7e6f856a3caf1b27fc94d5e5ba03d79b21703d12f898ef4",
+    "url": "https://docs.futureagi.com/docs/omega/cookbook/39-crash-safe-workflow"
+  }
+}
